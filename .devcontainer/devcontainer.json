@@ -74,7 +74,7 @@
     // do -- installProjectDependencies stays on. It does not reach pip, which is
     // why post-create.sh below still owns this repository's Python dependency
     // install.
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {}
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {}
   },
 
   "customizations": {
