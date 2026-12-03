@@ -66,7 +66,7 @@ pnpm run test-demo      # python ./tests/app.py — live OT&E API, needs credent
 - **Supply chain:** `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` is enforced
   workspace-wide — wait out a red build rather than lowering it.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`) and Python from the `python` Feature. Never
+  `devbase` devcontainer Feature (`devbase:3`) and Python from the `python` Feature. Never
   fork devbase's scripts here — repository-specific setup goes in
   `.devcontainer/post-create.sh`.
 - **Runtime version policy:** Node `engines` and `devEngines.packageManager` (pnpm
