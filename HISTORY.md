@@ -1,3 +1,10 @@
+## [6.0.2](https://github.com/centralnicgroup-opensource/rtldev-middleware-python-sdk/compare/v6.0.1...v6.0.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update docutils requirement from >=0.23.1 to >=0.23.2 ([ed71cdd](https://github.com/centralnicgroup-opensource/rtldev-middleware-python-sdk/commit/ed71cddfef9130f486a2723a1d400a2360caf560))
+
 ## [6.0.1](https://github.com/centralnicgroup-opensource/rtldev-middleware-python-sdk/compare/v6.0.0...v6.0.1) (2026-12-07)
 
 

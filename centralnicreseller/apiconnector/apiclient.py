@@ -189,7 +189,7 @@ class APIClient(object):
         """
         Get the current module version
         """
-        return "6.0.1"
+        return "6.0.2"
 
     def saveSession(self, session):
         """
